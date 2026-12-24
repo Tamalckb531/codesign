@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Codesign
 
-## Getting Started
+> Turn ordinary code snippets into something worth sharing.
 
-First, run the development server:
+Codesign is a simple and customizable code snippet sharing tool built for developers who want to present their code beautifully.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Whether you're sharing a snippet with your team, posting code on social media, or adding examples to documentation, Codesign makes it easy to customize and share your code.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Code Customization
+- Write or paste your code directly into the editor.
+- Choose from different programming languages.
+- Customize the appearance of your code snippets.
+- Add custom backgrounds to give your snippets a unique look.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Easy Sharing
+- Create visually appealing code snippets.
+- Copy your finished snippets with a single click.
+- Share code without compromising readability.
 
-## Learn More
+### Developer Friendly
+- Simple and intuitive interface.
+- Flexible customization options.
+- Designed to make code sharing quick and convenient.
 
-To learn more about Next.js, take a look at the following resources:
+## Why Codesign?
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Code is more than something we write; sometimes, it's something we want to showcase.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Codesign focuses on making that experience simple by combining code presentation, customization, and easy sharing in one place.
 
-## Deploy on Vercel
+## What I Would Improve
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+If I were to take Codesign further, I would focus on:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **More Customization:** Add additional themes, fonts, layouts, and styling options.
+- **Snippet Management:** Allow users to save, organize, and revisit their snippets.
+- **Shareable Links:** Introduce unique URLs for sharing snippets directly.
+- **Export Options:** Support exporting snippets in different image formats.
+- **User Experience:** Improve the editor experience with better keyboard shortcuts and workflow enhancements.
+
+---
+
+Built with ❤️ by [Tamal Chakraborty](https://github.com/Tamalckb531).
